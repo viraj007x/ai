@@ -1,0 +1,48 @@
+AppForge — Build Progress
+Phase 1: Project Scaffolding
+ Initialize Next.js project
+ Install dependencies (zod, openai, etc.)
+ Set up project structure
+Phase 2: Zod Schemas (Foundation)
+ Intent schema
+ Design schema
+ App config schema (UI, API, DB, Auth)
+ Validation report schema
+Phase 3: Compiler Pipeline
+ LLM client abstraction
+ Stage 1: Intent Extraction
+ Stage 2: System Design
+ Stage 3: Schema Generation
+ Stage 4: Refinement
+ Pipeline orchestrator
+Phase 4: Validation & Repair
+ Structural validator
+ Cross-layer validator
+ Semantic validator
+ Repair engine with targeted fix
+ Validation orchestrator
+Phase 5: Runtime Engine
+ Component library (Page, Form, Table, Chart, Nav, etc.)
+ Data layer (IndexedDB)
+ Auth engine
+ Renderer / App shell
+Phase 6: Frontend Interface
+ Design system (globals.css)
+ Layout + page structure
+ Prompt input component
+ Pipeline visualizer
+ Config viewer (tabbed JSON)
+ App preview (iframe)
+ Metrics panel
+Phase 7: API Routes
+ /api/compile route
+ /api/evaluate route
+ Preview page (runtime host)
+Phase 8: Evaluation Framework
+ 20 test cases (10 real + 10 edge)
+ Test runner
+ Metrics tracker
+Phase 9: Polish & Deploy
+ Error handling + edge cases
+ README.md
+ Deploy to Vercel
